@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Streamlit app",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\.venv\\Scripts\\streamlit.exe",
+            "args": [
+                "run",
+                "${workspaceFolder}\\app.py",
+                "--server.headless",
+                "false"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        }
+    ]
+}
